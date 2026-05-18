@@ -38,9 +38,12 @@ export function Hero() {
         <div className="space-y-6 lg:col-start-1 lg:row-start-2">
           <h1 className="max-w-4xl text-balance text-3xl font-semibold leading-tight tracking-[0.025em] sm:text-4xl lg:text-5xl">
             <span className="bg-gradient-to-r from-[#0044ff] via-blue-600 to-[#00f2ff] bg-clip-text text-transparent">
-              Python Automation Specialist
-            </span>{' '}
-            <span className="text-[#0f172a]">| AI &amp; ETL Pipelines</span>
+              Python Automation Engineer
+            </span>
+            <br className="sm:hidden" aria-hidden />
+            <span className="text-[#0f172a]">
+              <span className="hidden sm:inline"> </span>| eCommerce, AI &amp; Data Pipelines
+            </span>
           </h1>
 
           <p className="max-w-3xl text-pretty text-base font-semibold tracking-[0.03em] text-[#0f172a] sm:text-lg">
